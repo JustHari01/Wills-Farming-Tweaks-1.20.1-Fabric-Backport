@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "wills-farming-tweaks",
+  "version": "${version}",
+  "name": "Will's Farming Tweaks (Unofficial Backport)",
+  "description": "A simple lightweight mod to improve the vanilla experience of farming crops",
+  "authors": [
+    "Will Poulson"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/wills-farming-tweaks",
+    "sources": "https://github.com/JustHari01/Wills-Farming-Tweaks-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "assets/wills-farming-tweaks/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "uk.co.willpoulson.willsfarmingtweaks.WillsFarmingTweaks"
+    ]
+  },
+  "mixins": [
+    "wills-farming-tweaks.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*"
+  },
+  "suggests": {},
+  "contributors": [
+    "JustHari01"
+  ]
+}
